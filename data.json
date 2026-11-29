@@ -7894,16 +7894,6 @@
         "completionLinks": ""
       }
     ],
-    "2026-12-02": [
-      {
-        "projectId": "mkltwpanzsdw6b96wbe",
-        "taskId": "mw3z93h99xi32jwc8q",
-        "subtaskId": "mwiahjofktd3jvhvdac",
-        "time": null,
-        "scheduledAt": "2026-11-15T20:30:50.847Z",
-        "completedOnDay": false
-      }
-    ],
     "2026-12-03": [
       {
         "projectId": "mkltwpanzsdw6b96wbe",
@@ -7921,6 +7911,14 @@
         "subtaskId": "mwiaiqqtw1izfrtfh8b",
         "time": null,
         "scheduledAt": "2026-11-15T20:31:46.661Z",
+        "completedOnDay": false
+      },
+      {
+        "projectId": "mkltwpanzsdw6b96wbe",
+        "taskId": "mw3z93h99xi32jwc8q",
+        "subtaskId": "mwiahjofktd3jvhvdac",
+        "time": null,
+        "scheduledAt": "2026-11-29T18:23:48.678Z",
         "completedOnDay": false
       }
     ],
@@ -9446,7 +9444,7 @@
       "date": "2026-11-25"
     }
   ],
-  "lastUpdated": "2026-11-29T18:22:51.163Z",
+  "lastUpdated": "2026-11-29T18:23:48.678Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
