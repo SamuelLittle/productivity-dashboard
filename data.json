@@ -6236,20 +6236,6 @@
     }
   ],
   "dailyLists": {
-    "2026-08-27": [
-      {
-        "id": "mtc74i1bpm8bp23iky",
-        "title": "Work on post pooling wash i7 wash protocol",
-        "description": "",
-        "priority": "medium",
-        "completed": true,
-        "createdAt": "2026-08-28T00:10:59.279Z",
-        "time": null,
-        "completedAt": "2026-08-31T15:04:20.611Z",
-        "completionNotes": "",
-        "completionLinks": ""
-      }
-    ],
     "2026-09-02": [
       {
         "id": "mtc7689w3jmigxbkrdv",
@@ -6894,30 +6880,6 @@
         "scheduledAt": "2026-08-31T15:06:39.700Z",
         "completedOnDay": true,
         "completedAt": "2026-09-03T15:34:11.008Z",
-        "completionNotes": "",
-        "completionLinks": ""
-      }
-    ],
-    "2026-08-28": [
-      {
-        "projectId": "mpyqnvm6p9zp4xlp64m",
-        "taskId": "mtc75bunstimcgu07bk",
-        "subtaskId": "mtc75r8vdg2b03zbflo",
-        "time": null,
-        "scheduledAt": "2026-08-28T00:11:57.872Z",
-        "completedOnDay": true,
-        "completedAt": "2026-08-28T22:51:48.957Z",
-        "completionNotes": "",
-        "completionLinks": ""
-      },
-      {
-        "projectId": "mpyqnvm6p9zp4xlp64m",
-        "taskId": "mtc75bunstimcgu07bk",
-        "subtaskId": "mtc75ykmolp4fhb55w",
-        "time": null,
-        "scheduledAt": "2026-08-28T00:12:07.366Z",
-        "completedOnDay": true,
-        "completedAt": "2026-08-28T22:51:45.534Z",
         "completionNotes": "",
         "completionLinks": ""
       }
@@ -8048,69 +8010,20 @@
         "time": null,
         "scheduledAt": "2026-11-24T23:31:38.077Z",
         "completedOnDay": false
-      },
+      }
+    ],
+    "2026-11-30": [
       {
         "projectId": "mkltv6xwvh4ltoqkes",
         "taskId": "mvlb1t9iifvcdaubvhj",
         "subtaskId": "mwvbvm8s9bej25erww",
         "time": null,
-        "scheduledAt": "2026-11-25T18:48:40.020Z",
+        "scheduledAt": "2026-11-29T18:20:19.688Z",
         "completedOnDay": false
       }
     ]
   },
   "completedTasks": [
-    {
-      "id": "mt7jcdyjk6jxsugxwmg",
-      "title": "Order sgRNAs w Sylvia",
-      "completedAt": "2026-08-28T00:10:06.868Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-08-24"
-    },
-    {
-      "id": "mt7jelbx5ljg3kx9i8",
-      "title": "Prep for Freimer Thakore Lab meeting",
-      "completedAt": "2026-08-28T00:10:17.274Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-08-25"
-    },
-    {
-      "projectId": "mpyqnvm6p9zp4xlp64m",
-      "taskId": "msot20jrbopourlxc6r",
-      "subtaskId": "mt7jfxbltkt5jk79t4r",
-      "completedAt": "2026-08-28T00:10:37.648Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-08-26"
-    },
-    {
-      "id": "mt7jey49it5jjnvjkoh",
-      "title": "Freimer/Thakore Lab Meeting",
-      "completedAt": "2026-08-28T00:10:40.985Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-08-26"
-    },
-    {
-      "projectId": "mpyqnvm6p9zp4xlp64m",
-      "taskId": "mtc75bunstimcgu07bk",
-      "subtaskId": "mtc75ykmolp4fhb55w",
-      "completedAt": "2026-08-28T22:51:45.534Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-08-28"
-    },
-    {
-      "projectId": "mpyqnvm6p9zp4xlp64m",
-      "taskId": "mtc75bunstimcgu07bk",
-      "subtaskId": "mtc75r8vdg2b03zbflo",
-      "completedAt": "2026-08-28T22:51:48.957Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-08-28"
-    },
     {
       "id": "mtc74i1bpm8bp23iky",
       "title": "Work on post pooling wash i7 wash protocol",
@@ -9490,7 +9403,7 @@
       "date": "2026-11-24"
     }
   ],
-  "lastUpdated": "2026-11-25T18:48:40.041Z",
+  "lastUpdated": "2026-11-29T18:20:19.688Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
