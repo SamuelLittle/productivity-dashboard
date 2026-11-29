@@ -2002,7 +2002,16 @@
           "priority": "medium",
           "completed": false,
           "createdAt": "2026-10-23T18:33:53.727Z",
-          "subtasks": []
+          "subtasks": [
+            {
+              "id": "mx262vbv61q4qiz4pzn",
+              "title": "Make NGS projects in HITSLIMS",
+              "description": "",
+              "priority": "medium",
+              "completed": false,
+              "createdAt": "2026-11-29T18:22:51.163Z"
+            }
+          ]
         }
       ],
       "progressUpdates": [
@@ -8038,6 +8047,14 @@
         "time": null,
         "scheduledAt": "2026-11-29T18:22:18.195Z",
         "completedOnDay": false
+      },
+      {
+        "projectId": "mkltv6xwvh4ltoqkes",
+        "taskId": "mvlb6jwf71c1otvye2u",
+        "subtaskId": "mx262vbv61q4qiz4pzn",
+        "time": null,
+        "scheduledAt": "2026-11-29T18:22:51.163Z",
+        "completedOnDay": false
       }
     ]
   },
@@ -9429,7 +9446,7 @@
       "date": "2026-11-25"
     }
   ],
-  "lastUpdated": "2026-11-29T18:22:18.195Z",
+  "lastUpdated": "2026-11-29T18:22:51.163Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
