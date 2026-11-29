@@ -6226,9 +6226,12 @@
           "title": "test new vantage driver via p2p",
           "description": "",
           "priority": "medium",
-          "completed": false,
+          "completed": true,
           "createdAt": "2026-11-24T23:31:38.077Z",
-          "subtasks": []
+          "subtasks": [],
+          "completedAt": "2026-11-29T18:21:49.189Z",
+          "completionNotes": "",
+          "completionLinks": ""
         }
       ],
       "progressUpdates": [],
@@ -8021,7 +8024,10 @@
         "subtaskId": null,
         "time": null,
         "scheduledAt": "2026-11-24T23:31:38.077Z",
-        "completedOnDay": false
+        "completedOnDay": true,
+        "completedAt": "2026-11-29T18:21:49.189Z",
+        "completionNotes": "",
+        "completionLinks": ""
       }
     ],
     "2026-12-06": [
@@ -9413,9 +9419,17 @@
       "completionNotes": "",
       "completionLinks": "",
       "date": "2026-11-24"
+    },
+    {
+      "projectId": "mwvbwd6e93olhza42fn",
+      "taskId": "mwvbwpgd1gpz3hovz8z",
+      "completedAt": "2026-11-29T18:21:49.189Z",
+      "completionNotes": "",
+      "completionLinks": "",
+      "date": "2026-11-25"
     }
   ],
-  "lastUpdated": "2026-11-29T18:21:37.102Z",
+  "lastUpdated": "2026-11-29T18:21:49.189Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
