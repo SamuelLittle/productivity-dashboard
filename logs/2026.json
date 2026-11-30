@@ -5105,6 +5105,52 @@
         "completionNotes": "",
         "completionLinks": ""
       }
+    ],
+    "2026-08-31": [
+      {
+        "projectId": "mkltv6xwvh4ltoqkes",
+        "taskId": "msot0q1x8axc96qhr7l",
+        "subtaskId": "msot179butle57vkxo",
+        "time": null,
+        "scheduledAt": "2026-08-24T21:48:30.673Z",
+        "completedOnDay": true,
+        "completedAt": "2026-09-03T15:34:00.772Z",
+        "completionNotes": "",
+        "completionLinks": ""
+      },
+      {
+        "projectId": "mpyqnvm6p9zp4xlp64m",
+        "taskId": "mthddy4hafsbnvceva",
+        "subtaskId": "mthdemi8rkszzu5n8p",
+        "time": null,
+        "scheduledAt": "2026-08-31T15:05:40.208Z",
+        "completedOnDay": true,
+        "completedAt": "2026-09-03T15:34:04.707Z",
+        "completionNotes": "",
+        "completionLinks": ""
+      },
+      {
+        "projectId": "mpyqnvm6p9zp4xlp64m",
+        "taskId": "mthddy4hafsbnvceva",
+        "subtaskId": "mthdftqdzc4oeydxkqj",
+        "time": null,
+        "scheduledAt": "2026-08-31T15:06:36.229Z",
+        "completedOnDay": true,
+        "completedAt": "2026-09-03T15:34:13.700Z",
+        "completionNotes": "",
+        "completionLinks": ""
+      },
+      {
+        "projectId": "mpyqnvm6p9zp4xlp64m",
+        "taskId": "mthddy4hafsbnvceva",
+        "subtaskId": "mthdfjr6f14y18u0wb7",
+        "time": null,
+        "scheduledAt": "2026-08-31T15:06:39.700Z",
+        "completedOnDay": true,
+        "completedAt": "2026-09-03T15:34:11.008Z",
+        "completionNotes": "",
+        "completionLinks": ""
+      }
     ]
   },
   "taskOrder": {
@@ -9277,6 +9323,28 @@
       "completionNotes": "",
       "completionLinks": "",
       "date": "2026-08-28"
+    },
+    {
+      "id": "mtc74i1bpm8bp23iky",
+      "title": "Work on post pooling wash i7 wash protocol",
+      "completedAt": "2026-08-31T15:04:20.611Z",
+      "completionNotes": "",
+      "completionLinks": "",
+      "date": "2026-08-27"
+    },
+    {
+      "projectId": "mpyqnvm6p9zp4xlp64m",
+      "taskId": "msot20jrbopourlxc6r",
+      "subtaskId": "mspa6gjrmnafhix7by8",
+      "title": "i7 based normalization dev ops",
+      "completedAt": "2026-08-31T15:04:37.388Z"
+    },
+    {
+      "projectId": "mklu1lye4czo9brjznq",
+      "taskId": "mp07kxytswogf1924m",
+      "subtaskId": "mp07mqqlw1bk2vepds",
+      "title": "nucleoplate -> phenoplate",
+      "completedAt": "2026-08-31T16:14:08.916Z"
     }
   ]
 }
