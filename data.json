@@ -6880,9 +6880,12 @@
         "title": "Leukopak Isolation",
         "description": "",
         "priority": "medium",
-        "completed": false,
+        "completed": true,
         "createdAt": "2026-12-03T19:44:00.563Z",
-        "time": null
+        "time": null,
+        "completedAt": "2026-12-03T19:47:25.886Z",
+        "completionNotes": "",
+        "completionLinks": ""
       }
     ]
   },
@@ -9333,9 +9336,17 @@
       "completionNotes": "",
       "completionLinks": "",
       "date": "2026-12-01"
+    },
+    {
+      "id": "mx7yqn8z22m93l1uxto",
+      "title": "Leukopak Isolation",
+      "completedAt": "2026-12-03T19:47:25.886Z",
+      "completionNotes": "",
+      "completionLinks": "",
+      "date": "2026-12-02"
     }
   ],
-  "lastUpdated": "2026-12-03T19:47:19.313Z",
+  "lastUpdated": "2026-12-03T19:47:25.886Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
