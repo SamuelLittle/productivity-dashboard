@@ -2022,8 +2022,11 @@
               "title": "Metadata execution",
               "description": "",
               "priority": "medium",
-              "completed": false,
-              "createdAt": "2026-12-03T19:46:47.135Z"
+              "completed": true,
+              "createdAt": "2026-12-03T19:46:47.135Z",
+              "completedAt": "2026-12-03T19:47:19.313Z",
+              "completionNotes": "",
+              "completionLinks": ""
             }
           ]
         }
@@ -7995,7 +7998,10 @@
         "subtaskId": "mx7yu7rz93qi8ghv5",
         "time": null,
         "scheduledAt": "2026-12-03T19:46:47.136Z",
-        "completedOnDay": false
+        "completedOnDay": true,
+        "completedAt": "2026-12-03T19:47:19.313Z",
+        "completionNotes": "",
+        "completionLinks": ""
       }
     ]
   },
@@ -9318,9 +9324,18 @@
       "completionNotes": "",
       "completionLinks": "",
       "date": "2026-11-30"
+    },
+    {
+      "projectId": "mkltv6xwvh4ltoqkes",
+      "taskId": "mvlb6jwf71c1otvye2u",
+      "subtaskId": "mx7yu7rz93qi8ghv5",
+      "completedAt": "2026-12-03T19:47:19.313Z",
+      "completionNotes": "",
+      "completionLinks": "",
+      "date": "2026-12-01"
     }
   ],
-  "lastUpdated": "2026-12-03T19:46:47.136Z",
+  "lastUpdated": "2026-12-03T19:47:19.313Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
