@@ -6846,10 +6846,12 @@
         "title": "Self Eval in Workday!!",
         "description": "",
         "priority": "medium",
-        "completed": false,
-        "completedAt": null,
+        "completed": true,
+        "completedAt": "2026-12-03T19:42:12.640Z",
         "time": null,
-        "createdAt": "2026-11-19T18:08:08.928Z"
+        "createdAt": "2026-11-19T18:08:08.928Z",
+        "completionNotes": "",
+        "completionLinks": ""
       }
     ]
   },
@@ -9260,9 +9262,17 @@
       "completionNotes": "",
       "completionLinks": "",
       "date": "2026-11-30"
+    },
+    {
+      "id": "mwnv5fxc9aqjje5il6",
+      "title": "Self Eval in Workday!!",
+      "completedAt": "2026-12-03T19:42:12.640Z",
+      "completionNotes": "",
+      "completionLinks": "",
+      "date": "2026-11-30"
     }
   ],
-  "lastUpdated": "2026-12-03T19:42:06.900Z",
+  "lastUpdated": "2026-12-03T19:42:12.640Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
