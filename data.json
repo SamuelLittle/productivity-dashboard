@@ -6267,6 +6267,15 @@
           "completedAt": "2026-11-29T18:21:49.189Z",
           "completionNotes": "",
           "completionLinks": ""
+        },
+        {
+          "id": "mx7yvvtvfj9a1v9191",
+          "title": "Continued SDK eval via p2p",
+          "description": "",
+          "priority": "medium",
+          "completed": false,
+          "createdAt": "2026-12-03T19:48:04.963Z",
+          "subtasks": []
         }
       ],
       "progressUpdates": [],
@@ -7992,6 +8001,14 @@
         "time": null,
         "scheduledAt": "2026-12-03T19:44:35.791Z",
         "completedOnDay": false
+      },
+      {
+        "projectId": "mwvbwd6e93olhza42fn",
+        "taskId": "mx7yvvtvfj9a1v9191",
+        "subtaskId": null,
+        "time": null,
+        "scheduledAt": "2026-12-03T19:48:04.963Z",
+        "completedOnDay": false
       }
     ],
     "2026-12-01": [
@@ -9346,7 +9363,7 @@
       "date": "2026-12-02"
     }
   ],
-  "lastUpdated": "2026-12-03T19:47:25.886Z",
+  "lastUpdated": "2026-12-03T19:48:04.963Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
