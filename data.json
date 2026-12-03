@@ -4784,9 +4784,12 @@
           "title": "Onboard Sylvia to RNA extraction",
           "description": "",
           "priority": "medium",
-          "completed": false,
+          "completed": true,
           "createdAt": "2026-12-03T19:44:35.791Z",
-          "subtasks": []
+          "subtasks": [],
+          "completedAt": "2026-12-03T22:06:56.148Z",
+          "completionNotes": "",
+          "completionLinks": ""
         }
       ],
       "progressUpdates": [],
@@ -8000,7 +8003,10 @@
         "subtaskId": null,
         "time": null,
         "scheduledAt": "2026-12-03T19:44:35.791Z",
-        "completedOnDay": false
+        "completedOnDay": true,
+        "completedAt": "2026-12-03T22:06:56.147Z",
+        "completionNotes": "",
+        "completionLinks": ""
       },
       {
         "projectId": "mwvbwd6e93olhza42fn",
@@ -9361,9 +9367,17 @@
       "completionNotes": "",
       "completionLinks": "",
       "date": "2026-12-02"
+    },
+    {
+      "projectId": "mklu1lye4czo9brjznq",
+      "taskId": "mx7yrefjo47a06b32ke",
+      "completedAt": "2026-12-03T22:06:56.148Z",
+      "completionNotes": "",
+      "completionLinks": "",
+      "date": "2026-12-03"
     }
   ],
-  "lastUpdated": "2026-12-03T19:48:04.963Z",
+  "lastUpdated": "2026-12-03T22:06:56.148Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
