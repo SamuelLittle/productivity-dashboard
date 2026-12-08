@@ -6869,10 +6869,12 @@
         "title": "Self Eval in Workday!!",
         "description": "",
         "priority": "medium",
-        "completed": false,
-        "completedAt": null,
+        "completed": true,
+        "completedAt": "2026-12-08T15:58:32.218Z",
         "time": null,
-        "createdAt": "2026-11-19T18:08:08.928Z"
+        "createdAt": "2026-11-19T18:08:08.928Z",
+        "completionNotes": "",
+        "completionLinks": ""
       }
     ],
     "2026-11-30": [
@@ -6905,56 +6907,6 @@
     ]
   },
   "scheduledItems": {
-    "2026-09-04": [
-      {
-        "projectId": "mkltwpanzsdw6b96wbe",
-        "taskId": "mt7j9dtu70pe9swum8w",
-        "subtaskId": "mthfs7k7vpr9xiltqc",
-        "time": null,
-        "scheduledAt": "2026-08-31T16:12:13.255Z",
-        "completedOnDay": true,
-        "completedAt": "2026-09-08T15:21:44.692Z",
-        "completionNotes": "",
-        "completionLinks": ""
-      }
-    ],
-    "2026-09-07": [
-      {
-        "projectId": "mkltwpanzsdw6b96wbe",
-        "taskId": "mt7j9dtu70pe9swum8w",
-        "subtaskId": "mthfszp4yqczjc4efo",
-        "time": null,
-        "scheduledAt": "2026-08-31T16:12:49.720Z",
-        "completedOnDay": true,
-        "completedAt": "2026-09-08T15:22:02.012Z",
-        "completionNotes": "",
-        "completionLinks": ""
-      }
-    ],
-    "2026-09-08": [
-      {
-        "projectId": "mkltwpanzsdw6b96wbe",
-        "taskId": "mt7j9dtu70pe9swum8w",
-        "subtaskId": "mthftr6q5yrzdsputbg",
-        "time": null,
-        "scheduledAt": "2026-08-31T16:13:25.346Z",
-        "completedOnDay": true,
-        "completedAt": "2026-09-10T16:03:42.369Z",
-        "completionNotes": "",
-        "completionLinks": ""
-      },
-      {
-        "projectId": "mklu1lye4czo9brjznq",
-        "taskId": "mthfvhiuze0mw8hl3h",
-        "subtaskId": "mtstkn16o598k09hm2b",
-        "time": null,
-        "scheduledAt": "2026-09-08T15:23:46.535Z",
-        "completedOnDay": true,
-        "completedAt": "2026-09-08T17:46:24.191Z",
-        "completionNotes": "",
-        "completionLinks": ""
-      }
-    ],
     "2026-09-09": [
       {
         "projectId": "mkltwpanzsdw6b96wbe",
@@ -8038,51 +7990,6 @@
     ]
   },
   "completedTasks": [
-    {
-      "projectId": "mkltwpanzsdw6b96wbe",
-      "taskId": "mt7j9dtu70pe9swum8w",
-      "subtaskId": "mthfs7k7vpr9xiltqc",
-      "completedAt": "2026-09-08T15:21:44.693Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-09-04"
-    },
-    {
-      "projectId": "mpyqnvm6p9zp4xlp64m",
-      "taskId": "mthddy4hafsbnvceva",
-      "subtaskId": "mthdf5wu7dozfcykol6",
-      "completedAt": "2026-09-08T15:21:50.280Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-09-03"
-    },
-    {
-      "projectId": "mkltwpanzsdw6b96wbe",
-      "taskId": "mt7j9dtu70pe9swum8w",
-      "subtaskId": "mthfrnkadrye20yb36v",
-      "completedAt": "2026-09-08T15:21:53.324Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-09-03"
-    },
-    {
-      "projectId": "mkltwpanzsdw6b96wbe",
-      "taskId": "mt7j9dtu70pe9swum8w",
-      "subtaskId": "mthfszp4yqczjc4efo",
-      "completedAt": "2026-09-08T15:22:02.012Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-09-07"
-    },
-    {
-      "projectId": "mklu1lye4czo9brjznq",
-      "taskId": "mthfvhiuze0mw8hl3h",
-      "subtaskId": "mtstkn16o598k09hm2b",
-      "completedAt": "2026-09-08T17:46:24.191Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-09-08"
-    },
     {
       "projectId": "mkltwpanzsdw6b96wbe",
       "taskId": "mt7j9dtu70pe9swum8w",
@@ -9389,9 +9296,17 @@
       "completionNotes": "",
       "completionLinks": "",
       "date": "2026-12-03"
+    },
+    {
+      "id": "mwnv5fxc9aqjje5il6",
+      "title": "Self Eval in Workday!!",
+      "completedAt": "2026-12-08T15:58:32.218Z",
+      "completionNotes": "",
+      "completionLinks": "",
+      "date": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-12-03T22:06:59.963Z",
+  "lastUpdated": "2026-12-08T15:58:32.218Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
