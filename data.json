@@ -3559,8 +3559,11 @@
               "title": "NK Thaw + Isolation",
               "description": "",
               "priority": "medium",
-              "completed": false,
-              "createdAt": "2026-11-15T20:30:50.847Z"
+              "completed": true,
+              "createdAt": "2026-11-15T20:30:50.847Z",
+              "completedAt": "2026-12-09T20:05:18.389Z",
+              "completionNotes": "",
+              "completionLinks": ""
             },
             {
               "id": "mwiahx0fjh1bwghgs3",
@@ -7768,7 +7771,10 @@
         "subtaskId": "mwiahjofktd3jvhvdac",
         "time": null,
         "scheduledAt": "2026-11-29T18:23:48.678Z",
-        "completedOnDay": false
+        "completedOnDay": true,
+        "completedAt": "2026-12-09T20:05:18.389Z",
+        "completionNotes": "",
+        "completionLinks": ""
       }
     ],
     "2026-12-09": [
@@ -9295,9 +9301,18 @@
       "completionNotes": "",
       "completionLinks": "",
       "date": "2026-12-09"
+    },
+    {
+      "projectId": "mkltwpanzsdw6b96wbe",
+      "taskId": "mw3z93h99xi32jwc8q",
+      "subtaskId": "mwiahjofktd3jvhvdac",
+      "completedAt": "2026-12-09T20:05:18.389Z",
+      "completionNotes": "",
+      "completionLinks": "",
+      "date": "2026-12-08"
     }
   ],
-  "lastUpdated": "2026-12-09T20:05:09.161Z",
+  "lastUpdated": "2026-12-09T20:05:18.389Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
