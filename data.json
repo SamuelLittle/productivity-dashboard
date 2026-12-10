@@ -7790,16 +7790,6 @@
         "completionLinks": ""
       }
     ],
-    "2026-12-10": [
-      {
-        "projectId": "mkltwpanzsdw6b96wbe",
-        "taskId": "mw3z93h99xi32jwc8q",
-        "subtaskId": "mwiakzilp73sdnxn9ts",
-        "time": null,
-        "scheduledAt": "2026-11-15T20:33:31.341Z",
-        "completedOnDay": false
-      }
-    ],
     "2026-11-20": [
       {
         "projectId": "mkltwpanzsdw6b96wbe",
@@ -7975,36 +7965,19 @@
         "completionNotes": "",
         "completionLinks": ""
       }
+    ],
+    "2026-12-14": [
+      {
+        "projectId": "mkltwpanzsdw6b96wbe",
+        "taskId": "mw3z93h99xi32jwc8q",
+        "subtaskId": "mwiakzilp73sdnxn9ts",
+        "time": null,
+        "scheduledAt": "2026-12-10T23:39:53.744Z",
+        "completedOnDay": false
+      }
     ]
   },
   "completedTasks": [
-    {
-      "projectId": "mkltwpanzsdw6b96wbe",
-      "taskId": "mt7j9dtu70pe9swum8w",
-      "subtaskId": "mthftr6q5yrzdsputbg",
-      "completedAt": "2026-09-10T16:03:42.370Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-09-08"
-    },
-    {
-      "projectId": "mkltwpanzsdw6b96wbe",
-      "taskId": "mt7j9dtu70pe9swum8w",
-      "subtaskId": "mthfu8cvge3cod3y1u8",
-      "completedAt": "2026-09-10T16:03:47.491Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-09-09"
-    },
-    {
-      "projectId": "mklu1lye4czo9brjznq",
-      "taskId": "mthfvhiuze0mw8hl3h",
-      "subtaskId": "mthfwk5rz8le6r2xdfk",
-      "completedAt": "2026-09-10T16:03:50.662Z",
-      "completionNotes": "",
-      "completionLinks": "",
-      "date": "2026-09-09"
-    },
     {
       "id": "mu26b155s5j02ccd2tc",
       "title": "Run wet test of new PCR plates for automated BLADE-R",
@@ -9312,7 +9285,7 @@
       "date": "2026-12-08"
     }
   ],
-  "lastUpdated": "2026-12-09T20:05:18.389Z",
+  "lastUpdated": "2026-12-10T23:39:53.744Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
