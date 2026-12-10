@@ -1995,6 +1995,14 @@
               "completedAt": "2026-11-30T22:43:24.221Z",
               "completionNotes": "",
               "completionLinks": ""
+            },
+            {
+              "id": "mxi7auwnf6ovuk8kesc",
+              "title": "Final Tapestation runs",
+              "description": "",
+              "priority": "medium",
+              "completed": false,
+              "createdAt": "2026-12-10T23:41:22.295Z"
             }
           ]
         },
@@ -9304,7 +9312,7 @@
       "date": "2026-12-08"
     }
   ],
-  "lastUpdated": "2026-12-10T23:41:08.952Z",
+  "lastUpdated": "2026-12-10T23:41:22.295Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
