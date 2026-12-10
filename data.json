@@ -8027,6 +8027,14 @@
         "time": null,
         "scheduledAt": "2026-12-10T23:41:56.967Z",
         "completedOnDay": false
+      },
+      {
+        "projectId": "mkltv6xwvh4ltoqkes",
+        "taskId": "mvlb6jwf71c1otvye2u",
+        "subtaskId": "mxi7bbyfsybg650d7cb",
+        "time": null,
+        "scheduledAt": "2026-12-10T23:42:01.041Z",
+        "completedOnDay": false
       }
     ]
   },
@@ -9338,7 +9346,7 @@
       "date": "2026-12-08"
     }
   ],
-  "lastUpdated": "2026-12-10T23:41:56.967Z",
+  "lastUpdated": "2026-12-10T23:42:01.041Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
