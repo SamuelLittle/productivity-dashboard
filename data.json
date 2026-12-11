@@ -6941,26 +6941,16 @@
         "title": "continues NGS prep for final cytokine screen submission",
         "description": "",
         "priority": "medium",
-        "completed": false,
+        "completed": true,
         "createdAt": "2026-12-10T23:40:31.032Z",
-        "time": null
+        "time": null,
+        "completedAt": "2026-12-11T16:26:52.672Z",
+        "completionNotes": "",
+        "completionLinks": ""
       }
     ]
   },
   "scheduledItems": {
-    "2026-09-11": [
-      {
-        "projectId": "mklu1lye4czo9brjznq",
-        "taskId": "mthfvhiuze0mw8hl3h",
-        "subtaskId": "mu26j9oj27abbmqbz7k",
-        "time": null,
-        "scheduledAt": "2026-09-15T04:36:29.253Z",
-        "completedOnDay": true,
-        "completedAt": "2026-09-15T04:36:36.812Z",
-        "completionNotes": "",
-        "completionLinks": ""
-      }
-    ],
     "2026-09-16": [
       {
         "projectId": "mkltv6xwvh4ltoqkes",
@@ -9344,9 +9334,17 @@
       "completionNotes": "",
       "completionLinks": "",
       "date": "2026-12-08"
+    },
+    {
+      "id": "mxi79rco1kqdg4q4hv9",
+      "title": "continues NGS prep for final cytokine screen submission",
+      "completedAt": "2026-12-11T16:26:52.672Z",
+      "completionNotes": "",
+      "completionLinks": "",
+      "date": "2026-12-10"
     }
   ],
-  "lastUpdated": "2026-12-10T23:42:01.041Z",
+  "lastUpdated": "2026-12-11T16:26:52.672Z",
   "taskOrder": {},
   "dailyNotes": {
     "2026-09-25": "- lots of odds and ends today"
