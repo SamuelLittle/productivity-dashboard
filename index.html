@@ -134,6 +134,15 @@
                             </svg>
                             Projects
                         </button>
+                        <button class="nav-item" data-view="goals">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <circle cx="12" cy="12" r="6"/>
+                                <circle cx="12" cy="12" r="2"/>
+                            </svg>
+                            Goals
+                            <span id="goals-nav-badge" class="goals-nav-badge hidden" title="Monthly goal check-in is due">Check-in</span>
+                        </button>
                         <button class="nav-item" data-view="archive">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <polyline points="21 8 21 21 3 21 3 8"/>
@@ -381,6 +390,16 @@
                         </div>
                     </div>
 
+                    <!-- Goals View (rendered by goals.js) -->
+                    <div id="view-goals" class="view">
+                        <div id="goals-root"></div>
+                    </div>
+
+                    <!-- Goal Detail View (rendered by goals.js) -->
+                    <div id="view-goal-detail" class="view">
+                        <div id="goal-detail-root"></div>
+                    </div>
+
                     <!-- Archive View -->
                     <div id="view-archive" class="view">
                         <div class="view-header">
@@ -483,6 +502,11 @@
                                 <option value="none">Don't Schedule</option>
                             </select>
                         </div>
+                    </div>
+
+                    <div class="form-group hidden" id="task-milestone-group">
+                        <label for="task-milestone">Goal milestone (optional)</label>
+                        <select id="task-milestone"></select>
                     </div>
 
                     <div class="form-group hidden" id="custom-date-group">
@@ -599,6 +623,42 @@
                     <div class="modal-footer">
                         <button type="button" class="btn btn-ghost modal-cancel">Cancel</button>
                         <button type="submit" class="btn btn-primary">Create Project</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Goals: generic fields modal (goals.js builds the form body) -->
+        <div id="goal-fields-modal" class="modal hidden">
+            <div class="modal-overlay"></div>
+            <div class="modal-content goal-modal-content">
+                <div class="modal-header">
+                    <h3 id="goal-fields-title">Edit</h3>
+                    <button class="modal-close">&times;</button>
+                </div>
+                <form id="goal-fields-form">
+                    <div id="goal-fields-body"></div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-ghost modal-cancel">Cancel</button>
+                        <button type="submit" class="btn btn-primary" id="goal-fields-submit">Save</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Goals: check-in modal -->
+        <div id="goal-checkin-modal" class="modal hidden">
+            <div class="modal-overlay"></div>
+            <div class="modal-content goal-checkin-content">
+                <div class="modal-header">
+                    <h3 id="goal-checkin-title">Check-in</h3>
+                    <button class="modal-close">&times;</button>
+                </div>
+                <form id="goal-checkin-form">
+                    <div id="goal-checkin-body"></div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-ghost modal-cancel">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save check-in</button>
                     </div>
                 </form>
             </div>
@@ -1262,5 +1322,6 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <script src="app.js"></script>
+    <script src="goals.js"></script>
 </body>
 </html>

@@ -1233,6 +1233,7 @@ function renderAllViews() {
     renderCalendarView();
     updateProjectSelector();
     updateCalendarProjectFilter();
+    if (typeof renderGoalsAfterDataChange === 'function') renderGoalsAfterDataChange();
 }
 
 function renderTodayView() {
@@ -2719,6 +2720,7 @@ function createProjectTaskElement(task, project) {
                     ${task.priority || 'medium'}
                 </span>
                 ${hasSubtasks ? `<span>${completedSubtasks}/${task.subtasks.length} subtasks</span>` : ''}
+                ${typeof goalMilestoneChipHTML === 'function' ? goalMilestoneChipHTML(task) : ''}
             </div>
             ${scheduledBadge}
             ${tentativeBadge}
@@ -3064,6 +3066,8 @@ function switchView(viewName) {
     } else if (viewName === 'previous') {
         renderPreviousView();
     }
+
+    if (typeof onGoalsViewSwitch === 'function') onGoalsViewSwitch(viewName);
 }
 
 // ============================================
@@ -3744,6 +3748,10 @@ function openTaskModal(task = null, projectId = null) {
         elements.taskTime.value = '';
     }
 
+    if (typeof populateTaskMilestoneSelect === 'function') {
+        populateTaskMilestoneSelect(projectId, task?.milestoneId || null);
+    }
+
     elements.taskModal.classList.remove('hidden');
 }
 
@@ -3758,6 +3766,10 @@ function openSubtaskModal(parentTask, projectId) {
     elements.taskProject.value = projectId;
     elements.taskProject.disabled = true;
     elements.taskSchedule.value = 'none';
+
+    if (typeof populateTaskMilestoneSelect === 'function') {
+        populateTaskMilestoneSelect(projectId, null, { isSubtask: true });
+    }
 
     elements.taskModal.classList.remove('hidden');
 }
@@ -3880,14 +3892,24 @@ async function saveTaskInternal() {
             }
         }
     } else if (projectId) {
+        // Optional link to a goal milestone (goals.js). undefined = picker not
+        // shown, so leave any existing link untouched.
+        const milestoneId = typeof readTaskMilestoneSelection === 'function' ? readTaskMilestoneSelection() : undefined;
+        if (milestoneId !== undefined) taskData.milestoneId = milestoneId;
+
         const project = state.data.projects.find(p => p.id === projectId);
         if (project) {
             const existingIndex = project.tasks.findIndex(t => t.id === taskId);
             if (existingIndex >= 0) {
+                const existing = project.tasks[existingIndex];
+                // Editing must not reset completion state or creation date -
+                // taskData carries new-task defaults (completed: false, createdAt: now).
                 project.tasks[existingIndex] = {
-                    ...project.tasks[existingIndex],
+                    ...existing,
                     ...taskData,
-                    subtasks: project.tasks[existingIndex].subtasks
+                    completed: !!existing.completed,
+                    createdAt: existing.createdAt || taskData.createdAt,
+                    subtasks: existing.subtasks
                 };
             } else {
                 taskData.subtasks = [];
@@ -3918,9 +3940,12 @@ async function saveTaskInternal() {
         const standaloneData = { ...taskData, time: taskTime };
         const existingIndex = state.data.dailyLists[scheduledDate].findIndex(t => t.id === taskId);
         if (existingIndex >= 0) {
+            const existing = state.data.dailyLists[scheduledDate][existingIndex];
             state.data.dailyLists[scheduledDate][existingIndex] = {
-                ...state.data.dailyLists[scheduledDate][existingIndex],
-                ...standaloneData
+                ...existing,
+                ...standaloneData,
+                completed: !!existing.completed,
+                createdAt: existing.createdAt || standaloneData.createdAt
             };
         } else {
             state.data.dailyLists[scheduledDate].push(standaloneData);
@@ -8354,7 +8379,11 @@ function initEventListeners() {
     });
     document.getElementById('add-progress-btn')?.addEventListener('click', openProgressModal);
     document.getElementById('archive-project-btn')?.addEventListener('click', archiveProject);
-    document.getElementById('back-to-projects')?.addEventListener('click', () => switchView('projects'));
+    document.getElementById('back-to-projects')?.addEventListener('click', () => {
+        // If the user arrived here from a goal, Back returns to that goal.
+        if (typeof consumeGoalReturn === 'function' && consumeGoalReturn()) return;
+        switchView('projects');
+    });
     elements.exportBtn?.addEventListener('click', openExportModal);
     elements.linearExportBtn?.addEventListener('click', openLinearExportModal);
     elements.linearExportChooseFolderBtn?.addEventListener('click', chooseLinearExportFolder);
@@ -8580,6 +8609,7 @@ function initEventListeners() {
 function init() {
     initElements();
     initEventListeners();
+    if (typeof initGoals === 'function') initGoals();
     initAuth();
     initAiSummary();
     // Keep the "Synced Xm ago" text fresh even when nothing else changes.

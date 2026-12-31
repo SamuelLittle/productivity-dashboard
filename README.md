@@ -9,6 +9,7 @@ A personal productivity dashboard web app that syncs data with your GitHub repos
 - **Task Scheduling**: Schedule tasks for today, tomorrow, next week, or custom dates
 - **Task Completion**: Mark tasks complete with optional notes and links
 - **Progress Tracking**: Add progress updates to projects
+- **Goals**: Yearly goal register above projects — milestones with status, definition-of-done checklists, optional scorecards, monthly check-ins (due from the 25th), and optional task → milestone links (`task.milestoneId`)
 - **Archive**: Archive completed projects while keeping them accessible
 - **Monthly Reports**: Export completed work as Markdown, JSON, or plain text
 - **Responsive Design**: Works on desktop, tablet, and mobile devices
@@ -72,6 +73,7 @@ productivity-dashboard/
 ├── index.html      # Main HTML structure
 ├── styles.css      # All styling (responsive)
 ├── app.js          # Application logic and GitHub API
+├── goals.js        # Goals tab (all data under data.json `goals`; hooks into app.js are guarded by typeof checks)
 ├── data.json       # Your productivity data (synced with GitHub)
 ├── logs/           # Archived data.json log entries, by year (YYYY.json)
 ├── BUG_HUNTS.md    # Log of past code-audit/bug-hunt sessions - read before starting a new one
