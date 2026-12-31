@@ -9400,5 +9400,886 @@
   "archivedYears": [
     2025,
     2026
-  ]
+  ],
+  "goals": {
+    "version": 1,
+    "title": "2027 Professional Goals",
+    "year": 2027,
+    "startPeriod": "2027-01",
+    "createdAt": "2026-12-31T18:27:56.804Z",
+    "objective": "Lead the development and deployment of scalable, reliable biological experimentation platforms while delivering high-quality scientific screening datasets and enabling other scientists to operate those platforms independently.",
+    "principles": [
+      "Prioritize reliable scientific outputs over the discovery of a hit.",
+      "Distinguish a validated experiment from a reusable production platform.",
+      "Build capabilities that reduce organizational dependence on individual developers."
+    ],
+    "items": [
+      {
+        "id": "goal_mybwcohwlfmmn2jmt8",
+        "code": "1",
+        "name": "Prompt-to-perturbation",
+        "category": "Platform development",
+        "role": "Project lead",
+        "color": "#2563eb",
+        "success": "Agentic planning, reviewable deterministic execution, campaign provenance and analyzed results.",
+        "definition": "Demonstrate Level 2 autonomy: a scientist supplies experimental intent; an agent generates a reviewable plan, a scientist approves it, and the integrated workcell executes the approved campaign with deterministic routines, supervised exception handling, complete provenance and analysis.",
+        "startingPoint": "In 2026, demonstrated agentic A549 passage and longitudinal monitoring through MHS using the Vantage, PF400, Cytomat and Cytation. The new goal is campaign-level rather than procedure-level autonomy.",
+        "notes": "Candidate demonstration: multi-donor macrophage differentiation with longitudinal imaging. Matched transcriptomics is a stretch goal. Dependencies: MHS, workcell availability and team contributions.",
+        "linkedProjectIds": [
+          "mwvbwd6e93olhza42fn"
+        ],
+        "milestones": [
+          {
+            "id": "ms_mybwcohwg44b51n85ci",
+            "code": "P1",
+            "name": "Requirements defined",
+            "deliverable": "Project charter, use case and capability inventory.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwfqxj3hsribk",
+            "code": "P2",
+            "name": "Architecture assessed",
+            "deliverable": "Comparative assessment and documented architecture decision.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwsugewfvz3kk",
+            "code": "P3",
+            "name": "Planning and execution linked",
+            "deliverable": "Inspectable, reusable approved plan and routine artifacts.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwdkrwxcjodg",
+            "code": "P4",
+            "name": "Supervision and provenance",
+            "deliverable": "Persistent state, execution logs and exception-handling demonstration.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw051actt9dygs",
+            "code": "P5",
+            "name": "End-to-end validation",
+            "deliverable": "Pilot campaign, QC and reproducible analysis report.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw83ap5142hns",
+            "code": "P6",
+            "name": "Scientific demonstration",
+            "deliverable": "Completed primary-cell campaign, documentation and benchmarking.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          }
+        ],
+        "checklists": [
+          {
+            "id": "mybwcohw73954jowzpt",
+            "title": "Definition of done",
+            "items": [
+              {
+                "id": "mybwcohwt501rc2af0g",
+                "text": "A scientist can inspect, edit and approve the plan; routine execution does not require LLM reinterpretation.",
+                "done": false
+              },
+              {
+                "id": "mybwcohwefojeaw22oi",
+                "text": "Campaign progress and actual actions are recoverable and traceable.",
+                "done": false
+              },
+              {
+                "id": "mybwcohwkuy3y4l7pl",
+                "text": "Exceptions are handled within approved boundaries; consequential deviations require review.",
+                "done": false
+              },
+              {
+                "id": "mybwcohwzd12fp2rr9l",
+                "text": "Report and framework are reusable; human loading and scientific interpretation are acceptable.",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "actionItems": [
+          {
+            "id": "mybwcohw18ept06r9uf",
+            "text": "Define the demonstration, scientific constraints, supported operations and human approval boundaries.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwv556b2ta5t",
+            "text": "Evaluate fully agentic, deterministic Python and hybrid execution approaches using controlled validation scenarios.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwcqo6zl41hf4",
+            "text": "Develop a persistent, human-editable plan and execution record, with validation and version control.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwzlwv7a37dnr",
+            "text": "Establish persistent task/state tracking, logging, fault escalation and recovery review.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwxl4zyrlykum",
+            "text": "Integrate reproducible data ingestion, QC and scientific reporting.",
+            "done": false
+          }
+        ],
+        "scorecard": [],
+        "checkIns": [],
+        "createdAt": "2026-12-31T18:27:56.804Z"
+      },
+      {
+        "id": "goal_mybwcohwwsumvf6h1lo",
+        "code": "2",
+        "name": "Automated FLEXArray",
+        "category": "Platform productionization",
+        "role": "Platform lead",
+        "color": "#0f766e",
+        "success": "Integrated production workflow at the demonstrated scale, with minimal manual effort and independent use.",
+        "definition": "Deliver a production-ready, modular, end-to-end FLEXArray sample preparation platform capable of processing hundreds to thousands of samples with minimal human intervention, handing pooled material to the sequencing core for library preparation.",
+        "startingPoint": "Modules 1 and 2 are validated with the intended equipment. Operational tolerances are characterized and prior automated methods validated through sequencing. Module 3 requires implementation; workcell and engineering support are available.",
+        "notes": "Remaining work by module — 1. Dissociation and fixation: integrate the validated workflow and establish the handoff. 2. Sample hashing: integrate the validated workflow and track sample identities. 3. Pooling and submission preparation: implement and validate the automation. End-to-end orchestration: Green Button Go coordination, sample tracking, scheduling and integrated validation.\n\nThe proposed two-hour target represents an approximately 83% labor reduction. Cell-level hashing assignment and sample-level recovery are distinct metrics; both matter.",
+        "linkedProjectIds": [
+          "mu39fvpuyhq2d4m1yxe"
+        ],
+        "milestones": [
+          {
+            "id": "ms_mybwcohw57ej1et69wy",
+            "code": "F1",
+            "name": "Requirements approved",
+            "deliverable": "Module interface and workcell integration specification.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw6de3r3n375u",
+            "code": "F2",
+            "name": "Validated modules integrated",
+            "deliverable": "Standalone Green Button Go workflows for modules 1 and 2.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwi044fr9uuxs",
+            "code": "F3",
+            "name": "Module 3 operational",
+            "deliverable": "Implemented and validated pooling/preparation workflow.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw3nkobmqs08e",
+            "code": "F4",
+            "name": "Modules integrated",
+            "deliverable": "End-to-end orchestration with complete sample tracking.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwtsvg6i5kcn",
+            "code": "F5",
+            "name": "Scale validated",
+            "deliverable": "Benchmark sequencing dataset and performance comparison.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwna86tr2nkg8",
+            "code": "F6",
+            "name": "Platform deployed",
+            "deliverable": "Collaborator campaign, operating documentation and handover.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          }
+        ],
+        "checklists": [
+          {
+            "id": "mybwcohwes87gayyx7l",
+            "title": "Definition of done",
+            "items": [
+              {
+                "id": "mybwcohwmhnod7ls9ds",
+                "text": "All three modules operate independently and as an end-to-end integrated platform.",
+                "done": false
+              },
+              {
+                "id": "mybwcohwkbfjfiuazg",
+                "text": "Production-scale sequencing performance meets the scorecard.",
+                "done": false
+              },
+              {
+                "id": "mybwcohw89et8yuomj9",
+                "text": "Routine work can be executed by another trained scientist without developer oversight.",
+                "done": false
+              },
+              {
+                "id": "mybwcohwttham8v4aa",
+                "text": "Usable documentation and standardized collaborator project intake are in place.",
+                "done": false
+              }
+            ]
+          },
+          {
+            "id": "mybwcohwvd2zg4wrhi",
+            "title": "Personal development: Green Button Go",
+            "items": [
+              {
+                "id": "mybwcohwvybs133q1pk",
+                "text": "Personally author at least one complete module with engineer mentorship and review.",
+                "done": false
+              },
+              {
+                "id": "mybwcohwxsr066k9tdf",
+                "text": "Understand workflow scheduling, dependencies and instrument integration.",
+                "done": false
+              },
+              {
+                "id": "mybwcohw3um3nxciqov",
+                "text": "Independently modify, maintain and troubleshoot workflows.",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "actionItems": [
+          {
+            "id": "mybwcohw85k64gmma4",
+            "text": "Define module interfaces, functional requirements and supported sample formats.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwczcbkxaqgb6",
+            "text": "Pair with the automation engineer to develop Green Button Go proficiency.",
+            "done": false
+          },
+          {
+            "id": "mybwcohw863xthrpg0y",
+            "text": "Build and validate each standalone module and its data and material handoffs.",
+            "done": false
+          },
+          {
+            "id": "mybwcohw56pg4wunty9",
+            "text": "Integrate modules; characterize reliability, human intervention and sequencing output.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwd4253oeq2u",
+            "text": "Establish documented operating procedures, collaborator intake and independent operation.",
+            "done": false
+          }
+        ],
+        "scorecard": [
+          {
+            "id": "mybwcohwu92wq2u0fb",
+            "metric": "Campaign scale",
+            "baseline": "3,456 input wells (9 x 384)",
+            "target": "Match or exceed benchmark",
+            "current": ""
+          },
+          {
+            "id": "mybwcohwvaevnr1h72s",
+            "metric": "Mapped single cells",
+            "baseline": "Over 1 million mapped",
+            "target": "Comparable at equivalent input / sequencing depth",
+            "current": ""
+          },
+          {
+            "id": "mybwcohwvw0ev1xw0ch",
+            "metric": "Hands-on time",
+            "baseline": "12 hours over 3 days",
+            "target": "At most 2 hours (proposed)",
+            "current": ""
+          },
+          {
+            "id": "mybwcohwama1grkrh18",
+            "metric": "Unambiguous hashing assignment",
+            "baseline": "About 45% historically; >85% with revised procedure",
+            "target": "At least 85% at production scale",
+            "current": ""
+          },
+          {
+            "id": "mybwcohw2fbqx0kb4aj",
+            "metric": "Sample-level recovery",
+            "baseline": "Substantial historical sample loss",
+            "target": "Measure and improve recovery",
+            "current": ""
+          },
+          {
+            "id": "mybwcohwdszbr8bmjlf",
+            "metric": "Routine inter-module transfers",
+            "baseline": "Manual",
+            "target": "No routine manual transfers",
+            "current": ""
+          },
+          {
+            "id": "mybwcohw8gkn8lrxo8m",
+            "metric": "Independent operation",
+            "baseline": "Developer-operated",
+            "target": "At least one additional scientist",
+            "current": ""
+          },
+          {
+            "id": "mybwcohwcwvrs0mxofl",
+            "metric": "Scientific deployment",
+            "baseline": "Demonstrated at scale",
+            "target": "At least one collaborator campaign",
+            "current": ""
+          }
+        ],
+        "checkIns": [],
+        "createdAt": "2026-12-31T18:27:56.804Z"
+      },
+      {
+        "id": "goal_mybwcohw5yicynwl9cq",
+        "code": "3",
+        "name": "Early-pooling SMARTSeq",
+        "category": "Method and platform development",
+        "role": "Method and platform developer",
+        "color": "#7c3aed",
+        "success": "Validated early-pooling methodology and, if viable, integrated automation.",
+        "definition": "Develop and validate a modified SMARTSeq methodology that pools samples after indexed oligo-dT capture rather than after tagmentation. If scientifically and economically viable, integrate it into an automated workflow to reduce labor, reagent usage and instrument occupancy.",
+        "startingPoint": "Existing SMARTSeq is a team workhorse with individual automated steps, substantial manual transfers and approximately three working days of processing for 960 samples, including thermocycling. Early pooling has precedent but little internal feasibility evidence.",
+        "notes": "Phase B (S5–S6) is conditional: if feasibility or economic benefit is insufficient, document learnings and close the method-development phase — mark S5/S6 as Skipped. Set quantitative improvement targets after baselining.",
+        "linkedProjectIds": [
+          "mmfjn4b1w85dvswipdk"
+        ],
+        "milestones": [
+          {
+            "id": "ms_mybwcohw1fvkr606unu",
+            "code": "S1",
+            "name": "Baseline established",
+            "deliverable": "Current-method performance and cost assessment.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwwxy1jkha0k8",
+            "code": "S2",
+            "name": "Feasibility assessed",
+            "deliverable": "Small-scale evidence for the proposed modification.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw947lnsqvmdr",
+            "code": "S3",
+            "name": "Method benchmarked",
+            "deliverable": "Comparative quality, biological concordance and economic assessment.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw9j9vdvvviok",
+            "code": "S4",
+            "name": "Go/no-go decision",
+            "deliverable": "Documented decision on investment in automation.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwf6i8i6zvazg",
+            "code": "S5",
+            "name": "Workflow integrated",
+            "deliverable": "Validated automation workflow; ideally Green Button Go.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw7z7c12oltoe",
+            "code": "S6",
+            "name": "Production validated",
+            "deliverable": "Approx. 960-sample demonstration and operating documentation.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          }
+        ],
+        "checklists": [
+          {
+            "id": "mybwcohw23f0kaqpdne",
+            "title": "Definition of done",
+            "items": [
+              {
+                "id": "mybwcohwmqiqtyoifoa",
+                "text": "Scientific performance is comparable to the established workflow.",
+                "done": false
+              },
+              {
+                "id": "mybwcohw7bzmdbu9qhj",
+                "text": "Measured reduction in reagent cost, hands-on effort and instrument occupancy.",
+                "done": false
+              },
+              {
+                "id": "mybwcohw7shuz8qir3y",
+                "text": "Manual transfers minimized; workflow is documented and independently usable.",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "actionItems": [
+          {
+            "id": "mybwcohwglxwkztbftv",
+            "text": "Document the proposed approach and relevant scientific precedent.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwcj1qdngf2k",
+            "text": "Baseline the existing workflow: labor, elapsed time, reagent cost and instrument occupancy.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwmmvcqzenwmp",
+            "text": "Assess small-scale feasibility and benchmark output quality and biological concordance.",
+            "done": false
+          },
+          {
+            "id": "mybwcohw6wvulq6i659",
+            "text": "Review scientific and economic evidence with subject-matter experts before engineering integration.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwazi06yn2x7f",
+            "text": "If viable, implement the automated workflow, validate it at scale and document independent operation.",
+            "done": false
+          }
+        ],
+        "scorecard": [],
+        "checkIns": [],
+        "createdAt": "2026-12-31T18:27:56.804Z"
+      },
+      {
+        "id": "goal_mybwcohw4dbroreompc",
+        "code": "4A",
+        "name": "NK functional genomic screen",
+        "category": "Scientific delivery",
+        "role": "Execution lead",
+        "color": "#c2410c",
+        "success": "Reliable, defensible initial 50-gene dataset delivered to stakeholders.",
+        "definition": "Deliver and stand behind a reliable functional genomic screening dataset for the initial 50-gene target list. The outcome is a defensible dataset, not a guaranteed biological hit. Highest near-term screening priority.",
+        "startingPoint": "Assay optimization largely complete, positive control established, two candidate donors selected and most automation built. Donor validation against intended target cells, remaining automation and analysis are outstanding.",
+        "notes": "Dependencies: target nominations from biology leads and target cell provision by cell therapy manufacturing. Additional target lists are separately scoped extensions, not prerequisites for closing the initial campaign.",
+        "linkedProjectIds": [
+          "mkltwpanzsdw6b96wbe"
+        ],
+        "milestones": [
+          {
+            "id": "ms_mybwcohw7pnrhfy7uxn",
+            "code": "NK1",
+            "name": "Donor readiness established",
+            "deliverable": "Documented suitability assessment.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwhy8qoa3rhhq",
+            "code": "NK2",
+            "name": "Automation ready",
+            "deliverable": "Remaining validated automation protocols.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw6jh2xhgp4xg",
+            "code": "NK3",
+            "name": "Initial campaign complete",
+            "deliverable": "50-gene screening dataset and experimental metadata.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwuczsg59ytnm",
+            "code": "NK4",
+            "name": "Quality assessed",
+            "deliverable": "Control performance, replicate and gene-level concordance report.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwtadka95s8ra",
+            "code": "NK5",
+            "name": "Data delivered",
+            "deliverable": "Interpretable analysis and stakeholder review.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          }
+        ],
+        "checklists": [
+          {
+            "id": "mybwcohwwlq8qthkqn8",
+            "title": "Definition of done",
+            "items": [
+              {
+                "id": "mybwcohwf2jrxpc1nj6",
+                "text": "Positive controls clearly separate and negative controls behave as expected.",
+                "done": false
+              },
+              {
+                "id": "mybwcohwxn6kf8x0f8",
+                "text": "Replicate and same-gene measurements demonstrate appropriate consistency.",
+                "done": false
+              },
+              {
+                "id": "mybwcohwv68fa7dun7f",
+                "text": "Predefined quality thresholds, experimental coverage and limitations are documented.",
+                "done": false
+              },
+              {
+                "id": "mybwcohww8vuoxnwhm",
+                "text": "Stakeholders receive a reliable, interpretable dataset.",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "actionItems": [
+          {
+            "id": "mybwcohwq8p38p4gzi",
+            "text": "Confirm donor suitability and complete remaining automation readiness work.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwswsn4pcwkl",
+            "text": "Align with biology and manufacturing collaborators on target list and material availability.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwsqn41131eh",
+            "text": "Define dataset acceptance criteria before reviewing results where feasible.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwmllo9eme2dc",
+            "text": "Execute the agreed campaign; document actual coverage and deviations.",
+            "done": false
+          },
+          {
+            "id": "mybwcohw7h1ynkqbzau",
+            "text": "Complete quality assessment, analysis and communication to stakeholders.",
+            "done": false
+          }
+        ],
+        "scorecard": [],
+        "checkIns": [],
+        "createdAt": "2026-12-31T18:27:56.804Z"
+      },
+      {
+        "id": "goal_mybwcohwlakkebsswos",
+        "code": "4B",
+        "name": "COPD endothelial screen",
+        "category": "Scientific delivery",
+        "role": "Automation and execution lead",
+        "color": "#be123c",
+        "success": "Approximately 400-gene campaign executed; usable raw data and metadata delivered.",
+        "definition": "Transfer the biological assay to a high-throughput format, execute the approximately 400-gene endothelial campaign and deliver raw imaging and sequencing data with quality documentation and metadata to the computational biology team.",
+        "startingPoint": "Perturbation workflow validated. The biology team is evaluating the robustness of stress-related phenotypes. SMARTSeq is the anticipated readout; FLEXArray remains under consideration.",
+        "notes": "Biology team owns assay development; Sam and team own transfer, automation and execution; computational collaborator owns downstream biological analysis. Do not depend on new early-pooling SMARTSeq for delivery.",
+        "linkedProjectIds": [
+          "mu72dgvjcoi9jfphbqp"
+        ],
+        "milestones": [
+          {
+            "id": "ms_mybwcohw7wgja03br3d",
+            "code": "C1",
+            "name": "Scope finalized",
+            "deliverable": "Agreed screening design and sequencing modality.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw8esrjs4k6zy",
+            "code": "C2",
+            "name": "Assay ready for transfer",
+            "deliverable": "Documented biology-team readiness assessment.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwn44vm3v5gyp",
+            "code": "C3",
+            "name": "Automation validated",
+            "deliverable": "High-throughput workflow and transfer validation.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwl4g4y5f8m9",
+            "code": "C4",
+            "name": "Pilot assessed",
+            "deliverable": "Pilot dataset and decision to proceed.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwuy96g974ns9",
+            "code": "C5",
+            "name": "Campaign executed",
+            "deliverable": "Complete imaging and sequencing outputs.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohwa4qcrhyjkp5",
+            "code": "C6",
+            "name": "Data handed over",
+            "deliverable": "Raw data, metadata and QC accepted by collaborator.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          }
+        ],
+        "checklists": [
+          {
+            "id": "mybwcohw89yimsm9k0f",
+            "title": "Definition of done",
+            "items": [
+              {
+                "id": "mybwcohwbpwuhscn1w",
+                "text": "Automation and assay transfer validated; agreed experimental coverage delivered.",
+                "done": false
+              },
+              {
+                "id": "mybwcohwkktfned0sum",
+                "text": "Raw imaging and sequencing data, metadata and QC provided.",
+                "done": false
+              },
+              {
+                "id": "mybwcohwlo3xjlwidr",
+                "text": "Computational collaborator confirms suitability for downstream analysis.",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "actionItems": [
+          {
+            "id": "mybwcohweg7mfaobwfj",
+            "text": "Agree on scientific scope, readout, final campaign size and assay readiness criteria.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwxqtt1o2qiz",
+            "text": "Coordinate assay transfer with the biology team, including necessary high-throughput refinements.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwkt5db5rfye",
+            "text": "Develop and validate required automation protocols.",
+            "done": false
+          },
+          {
+            "id": "mybwcohw4c0aipnyxjv",
+            "text": "Complete pilot validation and review readiness before the main campaign.",
+            "done": false
+          },
+          {
+            "id": "mybwcohw0iw97vz3kouw",
+            "text": "Execute the campaign and provide traceable data and QC records.",
+            "done": false
+          }
+        ],
+        "scorecard": [],
+        "checkIns": [],
+        "createdAt": "2026-12-31T18:27:56.804Z"
+      },
+      {
+        "id": "goal_mybwcohwgz3mofmvq2",
+        "code": "4C",
+        "name": "iAstro / iMicroglia screen",
+        "category": "Capability transfer",
+        "role": "Technical mentor",
+        "color": "#64748b",
+        "success": "Successful knowledge transfer and independent project leadership.",
+        "definition": "Enable the new project lead to independently manage the screening campaign, through a successful transfer of project knowledge, automation experience and technical support. SMARTSeq is anticipated for the iAstro portion.",
+        "startingPoint": "",
+        "notes": "",
+        "linkedProjectIds": [
+          "mklu1lye4czo9brjznq"
+        ],
+        "milestones": [
+          {
+            "id": "ms_mybwcohwgor2em9pg3b",
+            "code": "I1",
+            "name": "Knowledge transferred",
+            "deliverable": "Project and automation documentation handed over.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw3mi95avnymv",
+            "code": "I2",
+            "name": "Technical training complete",
+            "deliverable": "Demonstrated familiarity with required tools.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw8jfqevwpgru",
+            "code": "I3",
+            "name": "Workflow support completed",
+            "deliverable": "Remaining agreed automation and transfer tasks supported.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          },
+          {
+            "id": "ms_mybwcohw870f5x6d4di",
+            "code": "I4",
+            "name": "Independent operation",
+            "deliverable": "New lead can manage and execute the campaign.",
+            "status": "not-started",
+            "targetDate": "",
+            "notes": "",
+            "completedAt": null,
+            "statusHistory": []
+          }
+        ],
+        "checklists": [
+          {
+            "id": "mybwcohwuyrvz45ppfm",
+            "title": "Definition of done",
+            "items": [
+              {
+                "id": "mybwcohw70qdcgfkiz",
+                "text": "The new project lead can operate independently, with no routine execution dependence on you.",
+                "done": false
+              }
+            ]
+          }
+        ],
+        "actionItems": [
+          {
+            "id": "mybwcohwgn4bq95kn54",
+            "text": "Consolidate and transfer existing project documentation and methods.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwji4lr6y91bq",
+            "text": "Train the new project lead on relevant automation tools and processes.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwz0x89joerg8",
+            "text": "Support remaining automation and assay transfer as needed.",
+            "done": false
+          },
+          {
+            "id": "mybwcohw8d3b5tser5",
+            "text": "Provide SMARTSeq workflow mentorship and targeted troubleshooting.",
+            "done": false
+          },
+          {
+            "id": "mybwcohwk74mb5c9w1",
+            "text": "Agree on handover expectations and avoid returning to routine project ownership.",
+            "done": false
+          }
+        ],
+        "scorecard": [],
+        "checkIns": [],
+        "createdAt": "2026-12-31T18:27:56.804Z"
+      }
+    ]
+  }
 }
